@@ -1,0 +1,43 @@
+name: Generate Streak Stats
+
+on:
+  # 6時間ごとに自動実行
+  schedule:
+    - cron: "0 3 * * *"
+  # 手動実行ボタンも有効化
+  workflow_dispatch:
+  # mainブランチへの push 時に実行
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      # Streak Stats SVG（ダーク）を生成
+      - name: generate-github-streak-stats (dark)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=gruvbox
+          path: dist/github-streak-stats-dark.svg
+
+      # Streak Stats SVG（ライト）を生成
+      - name: generate-github-streak-stats (light)
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=gruvbox-light
+          path: dist/github-streak-stats.svg
+
+      # 生成されたファイルを streak-stats ブランチへ push
+      - name: push github-streak-stats SVGs to the streak-stats branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: streak-stats
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
