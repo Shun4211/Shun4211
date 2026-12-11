@@ -41,18 +41,18 @@
 ### Languages
 <a href="https://skillicons.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html,css,js,c,python,processing,java,go&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html,css,js,c,python,processing,java,go&theme=light">
-    <img alt="My Skills (Languages)" src="https://skillicons.dev/icons?i=html,css,js,c,python,processing,java,go&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cc%2Cpython%2Cprocessing%2Cjava%2Cgo&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cc%2Cpython%2Cprocessing%2Cjava%2Cgo&theme=light">
+    <img alt="My Skills (Languages)" src="https://skillicons.dev/icons?i=html%2Ccss%2Cjs%2Cc%2Cpython%2Cprocessing%2Cjava%2Cgo&theme=dark">
   </picture>
 </a>
 
 ### Tools & Platforms
 <a href="https://skillicons.dev">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=light">
-    <img alt="My Skills (Tools & Platforms)" src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Clinux&theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Clinux&theme=light">
+    <img alt="My Skills (Tools & Platforms)" src="https://skillicons.dev/icons?i=git%2Cgithub%2Cvscode%2Clinux&theme=dark">
   </picture>
 </a>
 
